@@ -60,4 +60,4 @@ def test_call_method():
     response.ParseFromString(byte_response)
 
     assert response.successful == False
-    assert response.data == b'User function somecontract not present'
+    assert response.data == b'Contract somecontract not available'
